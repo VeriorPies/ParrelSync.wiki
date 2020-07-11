@@ -12,11 +12,11 @@ public class MyMultiplayerTestScript: MonoBehaviour
     void Start()
     {
         if (ClonesManager.IsClone()) {
-          // Automatically connect to local host
+          // This is a clone project, connect to local host
         }
-        else // If this is the original project 
+        else  
         { 
-          // Start server
+          // This is the original project, start server
         }
     }
 }
