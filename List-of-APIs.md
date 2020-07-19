@@ -24,5 +24,5 @@ public class MyMultiplayerTestScript: MonoBehaviour
 ```
 
 ### ClonesManager.GetArgument()
-Will return the custom argument set for the cloned project.  
+Will return the custom argument of the cloned project.  
 Check out the [[Argument]] page for more details.
