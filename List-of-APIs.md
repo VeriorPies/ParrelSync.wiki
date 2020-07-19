@@ -11,7 +11,8 @@ public class MyMultiplayerTestScript: MonoBehaviour
 {
     void Start()
     {
-        if (ClonesManager.IsClone()) {
+        if (ClonesManager.IsClone()) 
+        {
           // This is a clone project, connect to local host
         }
         else  
