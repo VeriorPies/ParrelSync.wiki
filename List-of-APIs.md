@@ -1,5 +1,5 @@
 ### ClonesManager.IsClone()
-Will return true if this is a cloned project, else false.  
+Will return true if this is a clone project, else false.  
 Here's an example usage:  
 ```
 // This should be editor only
