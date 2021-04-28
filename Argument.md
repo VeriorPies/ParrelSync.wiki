@@ -1,7 +1,7 @@
 Argument are a custom string that can be set up for each individual clone. It can be a simple string like "client"/"server", user name, or a complex json representing the loadout of a character.
 
 [[https://github.com/VeriorPies/ParrelSync/blob/master/Images/doc/Argument.png]]  
-↑ Argument can be set from the clones manager windows in the original project.
+↑ Argument can be set from the clones manager windows.
 
 To get the custom argument, invoke  ``` ClonesManager.GetArgument()``` :
 
