@@ -26,7 +26,7 @@ ParrelSync is determining the clone running status by checking the ```Temp/Unity
 However, in some cases(ex: Unity crash), the ```Temp/UnityLockfile``` won't be cleaned up.  
 If this happened, try deleting the ```Temp``` folder to reset the clone running status.
 
-### Why is Unity keeps Resolving packages when switching between clone and original?
+### Why is Unity keeps showing "Resolving packages" when switching between clone and original project?
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
 This will be resolved in the future update of ParrelSync.  
