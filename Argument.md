@@ -6,6 +6,7 @@ Argument are a custom string that can be set up for each individual clone.It can
 To get the custom argument, invoke  ``` ClonesManager.GetArgument()``` :
 
 ```
+// This should be editor only
 #if UNITY_EDITOR
 using UnityEngine;
 using ParrelSync;
