@@ -12,6 +12,6 @@ Saving assets directly from the clone editors is not recommended since it may be
 ### Why is Unity keeps Resolving packages when switching between clone and original?
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
-This will be resolved in the future update of ParrelSync.
+This will be resolved in the future update of ParrelSync.  
 Update: This has been fixed in the latest release (1.4.3)
   
