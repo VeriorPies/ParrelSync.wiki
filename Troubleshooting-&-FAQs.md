@@ -19,6 +19,8 @@ In the Clone Editor: Manual refresh by pressing "Ctrl + R"  or Enabled "Auto Ref
 - Make sure your project folder is being placed on a file system that supports the symbolic link. For example: NTFS  
 (Some file system commonly used in external storage, such as exFat, FAT32, doesn't support symbolic links)
 
+- Make sure all files' path length in the project won't exist 260 characters, as this is the default Windows limitation.
+
 ### Why is Unity keeps Resolving packages when switching between clone and original?
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
