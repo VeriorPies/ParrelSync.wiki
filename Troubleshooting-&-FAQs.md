@@ -19,5 +19,5 @@ In the Clone Editor: Manual refresh by pressing "Ctrl + R"  or Enabled "Auto Ref
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
 This will be resolved in the future update of ParrelSync.  
-Update: This has been fixed in the latest release (1.4.3)
+Update: This has been fixed in the [latest release](https://github.com/VeriorPies/ParrelSync/releases)
   
