@@ -12,8 +12,8 @@ Saving assets directly from the clone editors is not recommended since it may be
 ### Why aren't my changes being sync to the clone editor?
 Changes need to be saved to the disk to be reflected in the clone editor, to make sure this happens:  
   
-In the Original Editor: Do "File -> Save" and "File -> Save Project".   
-In the Clone Editor: Manual refresh by pressing "Ctrl + R"  or Enabled "Auto Refresh" in "Edit->Preference->General" (Which is enabled by default)
+- **In the Original Editor:** Do "File -> Save" and "File -> Save Project".   
+- **In the Clone Editor:** Manual refresh by pressing "Ctrl + R"  or Enabled "Auto Refresh" in "Edit->Preference->General" (Which is enabled by default)
 
 ### Can't clone the project / Can't open the cloned project
 - Make sure your project folder is being placed on a file system that supports the symbolic link. For example: NTFS  
