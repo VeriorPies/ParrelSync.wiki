@@ -9,6 +9,12 @@ Take git as example, you may want to add something like ```*_clone_[0-9]*/``` to
 ### Can I make changes to the project from the clone editor instances?
 Saving assets directly from the clone editors is not recommended since it may be overridden by other editor instances. By default, asset serialization is being disabled on all clone instances and changes can only be made from the original project editor. This feature can be disabled from the preferences window if needed.
 
+### Why aren't my changes being sync to the clone editor?
+Changes need to be saved to the disk to be reflected in the clone editor, to make sure this happens:  
+  
+In the Original Editor: Do "File -> Save" and "File -> Save Project".   
+In the Clone Editor: Manual refresh by pressing "Ctrl + R"  or Enabled "Auto Refresh" in "Edit->Preference->General" (Which is enabled by default)
+
 ### Why is Unity keeps Resolving packages when switching between clone and original?
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
