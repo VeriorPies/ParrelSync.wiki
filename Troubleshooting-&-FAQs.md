@@ -30,5 +30,5 @@ If this happened, try deleting the ```Temp``` folder to reset the clone running 
 This is a known issue of the current version of ParrelSync.   
 A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
 This will be fixed in the future update of ParrelSync.  
-Update: This has been fixed in the [latest release](https://github.com/VeriorPies/ParrelSync/releases) (version 1.4.3)
+Update: This has been fixed in the [latest release](https://github.com/VeriorPies/ParrelSync/releases) (>=1.4.3)
   
