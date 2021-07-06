@@ -27,8 +27,9 @@ However, in some cases(ex: Unity crash), the ```Temp/UnityLockfile``` won't be c
 If this happened, try deleting the ```Temp``` folder to reset the clone running status.
 
 ### Why is Unity keeps showing "Resolving packages" when switching between clone and original project?
-This is a known issue of the current version of ParrelSync.   
-A temporary workaround will be by manually replacing the clone's ```Packages``` folder with the one copy from the original project.   
-This will be fixed in the future update of ParrelSync.  
-Update: This has been fixed in the [latest release](https://github.com/VeriorPies/ParrelSync/releases) (>=1.5.0)
+This is a known issue before ParrelSync 1.5.0, please update to a newer version (>=1.5.0) if this happens to you.
+
+### Why isn't my newly installed package being synced to clone editors?
+The "Packages" folder will only be synced at the clone project launched.
+If you have made changes to the packages, please close and re-opened the clone projects.
   
