@@ -19,7 +19,7 @@ Changes need to be saved to the disk to be reflected in the clone editor, to mak
 - Make sure your project folder is being placed on a file system that supports the symbolic link. For example: NTFS  
 (Some file system commonly used in external storage, such as exFat, FAT32, doesn't support symbolic links)
 
-- Make sure all files' path length in the project won't exist 260 characters, as this is the default Windows limitation.
+- Make sure the project path length won't exist 260 characters, as this is the default Windows limitation.
 
 ### Clones remain in running status in Clones Manager after unexpected Unity crashed
 ParrelSync is determining the clone running status by checking the ```Temp/UnityLockfile``` file.  
