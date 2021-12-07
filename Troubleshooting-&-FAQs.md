@@ -32,4 +32,8 @@ This is a known issue before ParrelSync 1.5.0, please update to a newer version 
 ### Why isn't my newly installed package being synced to clone editors?
 The "Packages" folder will only be synced at the clone project launched.
 If you have made changes to the packages, please close and re-opened the clone projects.
+
+### My Unity Crash! (2021.2.0b14+ and 2022.1.0a9+)
+Please refer to this issue:
+https://github.com/VeriorPies/ParrelSync/issues/61
   
