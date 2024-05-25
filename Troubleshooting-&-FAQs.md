@@ -20,6 +20,7 @@ Changes need to be saved to the disk to be reflected in the clone editor, to mak
 (Some file system commonly used in external storage, such as exFat, FAT32, doesn't support symbolic links)
 
 - Make sure the project path length won't exist 260 characters, as this is the default Windows limitation.
+- Check project path to ensure there's no space/parenthesis in the paths (related [issue #95](https://github.com/VeriorPies/ParrelSync/issues/95))
 
 ### Clones remain in running status in Clones Manager after unexpected Unity crashed
 ParrelSync is determining the clone running status by checking the ```Temp/UnityLockfile``` file.  
