@@ -31,8 +31,11 @@ If this happened, try deleting the ```Temp``` folder to reset the clone running 
 This is a known issue before ParrelSync 1.5.0, please update to a newer version (>=1.5.0) if this happens to you.
 
 ### Why isn't my newly installed package being synced to clone editors?
+#### For ParrelSync < 1.5.3
 The "Packages" folder will only be synced at the clone project launched.
 If you have made changes to the packages, please close and re-opened the clone projects.
+#### For ParrelSync>= 1.5.3
+There's a `Sync Packages Folder` in the clone manager window, click it to manually trigger the sync.  
 
 ### My Unity Crash! (2021.2.0b14+ and 2022.1.0a9+)
 Please refer to this issue:
