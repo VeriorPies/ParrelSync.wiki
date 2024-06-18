@@ -35,7 +35,10 @@ This is a known issue before ParrelSync 1.5.0, please update to a newer version 
 The "Packages" folder will only be synced at the clone project launched.
 If you have made changes to the packages, please close and re-opened the clone projects.
 #### For ParrelSync>= 1.5.3
-There's a `Sync Packages Folder` in the clone manager window, click it to manually trigger the sync.  
+There's a `Sync Packages Folder` in the clone manager window, click it to manually trigger the package sync.  
+
+### Preferences.cs(91,31): error CS1503: Argument 1: cannot convert from 'string' to 'char'
+This is a known issue about .NET Standard 2.0 capability, please update to a newer version (>=1.5.3) if this happens to you.
 
 ### My Unity Crash! (2021.2.0b14+ and 2022.1.0a9+)
 Please refer to this issue:
