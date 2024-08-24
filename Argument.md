@@ -21,7 +21,7 @@ public class CustomArgumentExample : MonoBehaviour
             Debug.Log("This is a clone project.");
             // Get the custom argument for this clone project.  
             string customArgument = ClonesManager.GetArgument();
-            // Do what ever you need with the argument string.
+            // Do whatever you need with the argument string.
             Debug.Log("The custom argument of this clone project is: " + customArgument);            
         }
         else
