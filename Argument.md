@@ -3,7 +3,7 @@ Argument are a custom string that can be set up for each individual clone. It ca
 [[https://github.com/VeriorPies/ParrelSync/blob/master/Images/doc/Argument.png]]  
 ↑ Argument can be set from the clones manager windows.
 
-To get the custom argument, invoke  ``` ClonesManager.GetArgument()``` :
+To get the custom argument, invoke  ```ClonesManager.GetArgument()``` :
 
 ```
 // This should be editor only
